@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+config.json
+*.egg-info/
+dist/
+build/
+.env
+cover_*.png
+comic_*.png
